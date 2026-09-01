@@ -1,20 +1,16 @@
-# Vue 3 project
+# An interactive Vue 3 configurator with complex business logic and nested JSON processing.
 
-The project was created to study the basic concepts of Vue.js.
-
-The project implements work with dynamic data in the server configurator component.
-
-The project was created using Vue 3 + Vite.
+### Key Features
+* **Interactive Configurator:** Processes complex JSON data, executing heavy business logic including dependency handling, conditional validation, and dynamic price calculation based on multi-level structures.
+* **Performance Optimization:** Utilizes fine-grained reactivity and memoization strategies to prevent UI freezes when rendering heavily interconnected configuration parameters.
+* **Client-Side Persistence:** Integrates synchronization between LocalStorage and Pinia, allowing users to store, manage, and modify their configurations across sessions.
+* **Cart Logic:** Implements a robust cart management module supporting real-time price recalculation, cart item editing, and state serialization for the checkout pipeline.
 
 ### Tech Stack
-
-This project is built using the following tools and libraries:
-
-* **Frontend:** Vue.js v.3
-* **TypeScript**
-* **Composition API Vue 3**
-* **Build Tool / Bundler:** Vite  
-* **Styling:** SCSS
+* **Framework:** Vue 3 (Composition API)
+* **Language:** TypeScript
+* **Build Tool:** Vite
+* **State Management:** Pinia
 * **Routing:** Vue Router
-* **Application state management:** Pinia
+* **Styling:** SCSS
 * **Testing:** Vitest
